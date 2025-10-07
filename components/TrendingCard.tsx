@@ -22,6 +22,7 @@ const TrendingCard = ({
             maskElement={
               <Text className="font-bold text-white text-6xl">{index + 1}</Text>
             }
+            androidRenderingMode="software"
           >
             <Image
               source={images.rankingGradient}

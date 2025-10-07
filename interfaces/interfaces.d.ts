@@ -13,6 +13,7 @@ interface Movie {
   video: boolean;
   vote_average: number;
   vote_count: number;
+  runtime: number | null;
 }
 
 interface TrendingMovie {
@@ -21,6 +22,18 @@ interface TrendingMovie {
   title: string;
   count: number;
   poster_url: string;
+}
+
+interface SavedMovie {
+  $id: string;
+  userId: string;
+  movie_id: number;
+  title: string;
+  poster_url: string;
+  release_date: string;
+  vote_average: number;
+  vote_count: number;
+  overview: string;
 }
 
 interface MovieDetails {
